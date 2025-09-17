@@ -101,7 +101,7 @@ addItemBtn.addEventListener('click', () => {
 
         list.removeChild(listItem);
 
-        document.querySelector('input').focus();
+        input.focus();
         
         displayList();
     });
